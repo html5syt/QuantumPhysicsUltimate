@@ -1,0 +1,14 @@
+d:\Projects\Reverse\QuantumPhysics\decrypt-tools\obj\Debug\net10.0\DecryptTools.GeneratedMSBuildEditorConfig.editorconfig
+d:\Projects\Reverse\QuantumPhysics\decrypt-tools\obj\Debug\net10.0\DecryptTools.AssemblyInfoInputs.cache
+d:\Projects\Reverse\QuantumPhysics\decrypt-tools\obj\Debug\net10.0\DecryptTools.AssemblyInfo.cs
+d:\Projects\Reverse\QuantumPhysics\decrypt-tools\obj\Debug\net10.0\DecryptTools.csproj.CoreCompileInputs.cache
+D:\Projects\Reverse\QuantumPhysics\decrypt-tools\bin\Debug\net10.0\DecryptTools.exe
+D:\Projects\Reverse\QuantumPhysics\decrypt-tools\bin\Debug\net10.0\DecryptTools.deps.json
+D:\Projects\Reverse\QuantumPhysics\decrypt-tools\bin\Debug\net10.0\DecryptTools.runtimeconfig.json
+D:\Projects\Reverse\QuantumPhysics\decrypt-tools\bin\Debug\net10.0\DecryptTools.dll
+D:\Projects\Reverse\QuantumPhysics\decrypt-tools\bin\Debug\net10.0\DecryptTools.pdb
+D:\Projects\Reverse\QuantumPhysics\decrypt-tools\obj\Debug\net10.0\DecryptTools.dll
+D:\Projects\Reverse\QuantumPhysics\decrypt-tools\obj\Debug\net10.0\refint\DecryptTools.dll
+D:\Projects\Reverse\QuantumPhysics\decrypt-tools\obj\Debug\net10.0\DecryptTools.pdb
+D:\Projects\Reverse\QuantumPhysics\decrypt-tools\obj\Debug\net10.0\DecryptTools.genruntimeconfig.cache
+D:\Projects\Reverse\QuantumPhysics\decrypt-tools\obj\Debug\net10.0\ref\DecryptTools.dll

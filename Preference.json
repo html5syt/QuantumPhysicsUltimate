@@ -1,0 +1,203 @@
+{
+    "Version": 1,
+    "Settings": "{\"Interface.Tutorial\":true,\"Interface.Dark\":false,\"Graphic.Antialias\":true,\"Graphic.Shadow\":false,\"Graphic.Framerate\":false,\"Graphic.Vignette\":true,\"Graphic.Bloom\":false,\"Graphic.VSync\":false,\"Graphic.Saving\":true,\"Privacy.Pushing\":true,\"Privacy.ShowBadge\":true,\"Privacy.Logging\":true,\"Audio.VolumeMusic\":100,\"Audio.VolumeSound\":100,\"Circuit.Autosave\":true,\"Circuit.Electron\":true,\"Circuit.Brightness\":50,\"Circuit.Tutorial\":false,\"Circuit.DefaultLock\":false,\"Circuit.Optimization\":false,\"Celestial.Autosave\":true,\"Celestial.Brightness\":50,\"Celestial.Scaling\":true,\"Celestial.Tutorial\":true,\"Electromagnet.Autosave\":true,\"Electromagnet.Brightness\":50,\"Electromagnet.Tutorial\":true,\"Circuit.Precision\":0,\"Celestial.Precision\":0,\"Electromagnet.Precision\":0,\"Celestial.Music\":false,\"Term.Agree.China\":true,\"Logging.Agree\":true,\"Term.Agree.MobTech\":true}",
+    "Dependency": null,
+    "Tutorials": [],
+    "OfflineLogs": {},
+    "LogSetting": null,
+    "LastPushTags": null,
+    "PushToken": null,
+    "PushPlatform": null,
+    "Region": 0,
+    "Regions": {
+        "China": {
+            "Token": "P8dDAfuJplRjV0CTcW6hY92zZoyBn4NX",
+            "AuthCode": "3V8CUKAPaImxSv1lb9XT7owgp0cMOZ6N",
+            "DeviceID": null,
+            "DevicePassword": null,
+            "User": {
+                "ID": "6388cb51fee232bc86807abf",
+                "Nickname": "Html5syt.",
+                "Signature": null,
+                "Verification": null,
+                "Avatar": 0,
+                "AvatarRegion": 0,
+                "Decoration": 0,
+                "Gold": 9999999,
+                "Diamond": 9999999,
+                "Fragment": 9999999,
+                "Level": 4,
+                "Experience": 1250,
+                "Prestige": 0,
+                "Subscription": 0,
+                "SubscriptionUntil": "0001-01-01T08:00:00+08:00",
+                "IsBinded": true,
+                "Regions": [
+                    1
+                ],
+                "Socials": {
+                    "Wechat": "oC9kUwEXcvBGPUc36zuxOcxcqSkQ",
+                    "QQ-Android": "928BF77C90251EAA1D47406D909B614E"
+                },
+                "IsAdministrator": false,
+                "IsEditor": false,
+                "IsJunior": false,
+                "IsVolunteer": false,
+                "IsOldtimer": false,
+                "IsBanned": false
+            },
+            "Statistic": {
+                "ID": "6388cb51fee232bc86807abf",
+                "PushToken": null,
+                "PushRecord": 0,
+                "UnreadMessages": 0,
+                "UnreadLetters": 0,
+                "Registration": "2022-12-01T23:42:09.195+08:00",
+                "LastLogin": "2026-05-16T10:17:19.864+08:00",
+                "LoginContinuity": 0,
+                "LoginCounter": 198,
+                "ResearchSurvey": null,
+                "BannedUntil": "0001-01-01T08:00:00+08:00",
+                "TermUntil": "0001-01-01T08:00:00+08:00",
+                "FirstPublished": "2022-12-01T23:42:09.195+08:00",
+                "PushTags": [],
+                "PushFrequency": 0,
+                "Cover": null,
+                "CommentCount": 0,
+                "Activities": [
+                    {
+                        "ActivityID": "60afd2facc3c7e504cedaa6b",
+                        "Counters": [
+                            1
+                        ],
+                        "Gains": [
+                            0
+                        ],
+                        "Avails": [],
+                        "Expiration": "2030-12-31T15:00:00+08:00",
+                        "LastModified": "0001-01-01T08:00:00+08:00",
+                        "Finished": true
+                    },
+                    {
+                        "ActivityID": "5efd54a9a533c76504c81ba9",
+                        "Counters": [
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0,
+                            0
+                        ],
+                        "Gains": [
+                            0
+                        ],
+                        "Avails": [],
+                        "Expiration": "2030-12-31T15:00:00+08:00",
+                        "LastModified": "2026-05-16T08:00:00+08:00",
+                        "Finished": false
+                    },
+                    {
+                        "ActivityID": "5b63edc3795d574798950a82",
+                        "Counters": [
+                            1
+                        ],
+                        "Gains": [
+                            0
+                        ],
+                        "Avails": [],
+                        "Expiration": "2030-12-31T15:00:00+08:00",
+                        "LastModified": "0001-01-01T08:00:00+08:00",
+                        "Finished": true
+                    }
+                ],
+                "Counters": {},
+                "Surveys": {},
+                "LastVersion": 2502,
+                "LastLanguage": "Chinese",
+                "LastDeviceID": "f85429f0a1c096efdfd65f064e476131",
+                "LastTimezone": "Local",
+                "StarCount": 0,
+                "SupportCount": 0,
+                "ExperimentCount": 0,
+                "FollowingCount": 0,
+                "FollowerCount": 6,
+                "InteractionCount": 0,
+                "RewardCount": 100,
+                "SurveyCount": 0,
+                "Experiment": "1012-0"
+            },
+            "Backpack": {
+                "ID": "6388cb51fee232bc86807abf",
+                "Trials": {
+                    "1;0;Electric Bell": "2022-12-13T10:04:57.987+08:00",
+                    "1;0;Buzzer": "2022-12-13T10:06:47.229+08:00",
+                    "1;0;Photodiode": "2023-03-01T17:29:22.281+08:00",
+                    "1;0;Musical Box": "2023-03-08T14:04:17.087+08:00",
+                    "1;0;Comparator": "2026-04-22T09:04:35.755+08:00"
+                },
+                "Inventories": {},
+                "Purchases": {
+                    "1;0;Photoresistor": {
+                        "PurchaseDate": "2023-01-13T14:14:27.004+08:00"
+                    },
+                    "1;3;Jungle": {
+                        "PurchaseDate": "2026-04-19T09:00:34.559+08:00"
+                    }
+                }
+            },
+            "Blacklist": [],
+            "LastShowActivity": "2026-05-16T00:00:00+08:00",
+            "LastSynchronization": "2026-05-16T02:17:32.953097Z"
+        }
+    },
+    "Servers": {
+        "Servers": {
+            "US": {
+                "Region": 1,
+                "APIServers": [
+                    "https://physics-api-us.turtlesim.com/"
+                ],
+                "FailedAPIServers": [],
+                "StaticServers": [
+                    "http://physics-static-us.turtlesim.com/"
+                ],
+                "FailedStaticServers": [],
+                "ForumServers": [
+                    "https://physicslab.turtlesim.com/"
+                ],
+                "FailedForumServers": [],
+                "HomeServers": [
+                    "https://turtlesim.com/"
+                ],
+                "FailedHomeServers": []
+            },
+            "China": {
+                "Region": 0,
+                "APIServers": [
+                    "https://physics-api-cn.turtlesim.com/",
+                    "https://52.77.163.65/|physics-api-cn.netlogoweb.org",
+                    "http://52.77.163.65/|physics-api-cn.netlogoweb.org",
+                    "https://physics-api-cn.turtlesim.net/"
+                ],
+                "FailedAPIServers": [
+                    "https://physics-api-cn.turtlesim.com/",
+                    "https://52.77.163.65/|physics-api-cn.netlogoweb.org"
+                ],
+                "StaticServers": [
+                    "http://physics-static-cn.turtlesim.com/",
+                    "http://physics-lab.oss-cn-hongkong.aliyuncs.com/"
+                ],
+                "FailedStaticServers": [],
+                "ForumServers": [
+                    "https://pl.turtlesim.com/"
+                ],
+                "FailedForumServers": [],
+                "HomeServers": [
+                    "https://dl.turtlesim.com/"
+                ],
+                "FailedHomeServers": []
+            }
+        }
+    }
+}
